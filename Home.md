@@ -10,7 +10,7 @@ The ZeroTier Toolkit is your one-stop solution for building, configuring, deploy
 - [Advanced Configuration](https://github.com/cywf/zerotier-toolkit/wiki/Advanced-Configuration)
   - Dive deep into advanced features
   - Tips and tricks for optimization
-- [Troubleshooting Guide](#troubleshooting-guide)
+- [Troubleshooting Guide](https://github.com/cywf/zerotier-toolkit/wiki/Troubleshooting-Guide)
   - Solutions to common issues
   - Diagnostic tools
 - [Use Cases](#use-cases)
