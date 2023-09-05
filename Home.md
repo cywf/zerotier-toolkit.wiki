@@ -13,7 +13,7 @@ The ZeroTier Toolkit is your one-stop solution for building, configuring, deploy
 - [Troubleshooting Guide](https://github.com/cywf/zerotier-toolkit/wiki/Troubleshooting-Guide)
   - Solutions to common issues
   - Diagnostic tools
-- [Use Cases](#use-cases)
+- [Use Cases](https://github.com/cywf/zerotier-toolkit/wiki/Use-Cases)
   - Real-world applications of the toolkit
 - [Community Contributions](#community-contributions)
   - How to contribute and get involved
