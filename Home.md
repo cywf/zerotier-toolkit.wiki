@@ -15,7 +15,7 @@ The ZeroTier Toolkit is your one-stop solution for building, configuring, deploy
   - Diagnostic tools
 - [Use Cases](https://github.com/cywf/zerotier-toolkit/wiki/Use-Cases)
   - Real-world applications of the toolkit
-- [Community Contributions](#community-contributions)
+- [Community Contributions](https://github.com/cywf/zerotier-toolkit/wiki/Community-Contributions)
   - How to contribute and get involved
 
 ## 🚀 Quick Links
